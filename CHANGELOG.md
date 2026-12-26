@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.17.4](https://github.com/aaronriekenberg/yahs/compare/yahs-v2.17.3...yahs-v2.17.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* cargo update ([#315](https://github.com/aaronriekenberg/yahs/issues/315)) ([0955f4c](https://github.com/aaronriekenberg/yahs/commit/0955f4c5e0fb1374321379b368e96ce0dfe85313))
+* cargo update ([#317](https://github.com/aaronriekenberg/yahs/issues/317)) ([266b07d](https://github.com/aaronriekenberg/yahs/commit/266b07da44f1f170abf5628ab613c7c8f9f9d3a2))
+* cargo update ([#318](https://github.com/aaronriekenberg/yahs/issues/318)) ([131a93d](https://github.com/aaronriekenberg/yahs/commit/131a93d8409e42142c7369f0777d3cff11fd38d7))
+* cargo update ([#319](https://github.com/aaronriekenberg/yahs/issues/319)) ([0e4559c](https://github.com/aaronriekenberg/yahs/commit/0e4559cf7b279ae14df3dbc40576b8e53751221a))
+* cargo update ([#320](https://github.com/aaronriekenberg/yahs/issues/320)) ([b63851e](https://github.com/aaronriekenberg/yahs/commit/b63851e26231640185f1215c4a6942c2b0ffcb32))
+* cargo update ([#321](https://github.com/aaronriekenberg/yahs/issues/321)) ([b2dc7b2](https://github.com/aaronriekenberg/yahs/commit/b2dc7b27f2f6fe2eccb13b77ef5bff11253ef917))
+* cargo update ([#322](https://github.com/aaronriekenberg/yahs/issues/322)) ([397314b](https://github.com/aaronriekenberg/yahs/commit/397314b9e7833c527031d4a3d9b3a915a1391423))
+* cargo update ([#323](https://github.com/aaronriekenberg/yahs/issues/323)) ([c3409ee](https://github.com/aaronriekenberg/yahs/commit/c3409ee5fc9b3da1e0c35153563fe190da948b08))
+* cargo update ([#324](https://github.com/aaronriekenberg/yahs/issues/324)) ([159d064](https://github.com/aaronriekenberg/yahs/commit/159d064161579b59893be2b3f60928ea339804c6))
+* cargo update ([#325](https://github.com/aaronriekenberg/yahs/issues/325)) ([d4152d0](https://github.com/aaronriekenberg/yahs/commit/d4152d0aad1f31c849c629dff3ad249c9c6953ec))
+* cargo update ([#326](https://github.com/aaronriekenberg/yahs/issues/326)) ([f229530](https://github.com/aaronriekenberg/yahs/commit/f2295306a8747433e7ae09c6db2ba387b811961c))
+* cargo update ([#327](https://github.com/aaronriekenberg/yahs/issues/327)) ([f7f44cb](https://github.com/aaronriekenberg/yahs/commit/f7f44cbfefcd07de619ae36e862342ca1aec4eea))
+* cargo update ([#328](https://github.com/aaronriekenberg/yahs/issues/328)) ([ad670e8](https://github.com/aaronriekenberg/yahs/commit/ad670e815a6d84a8124874a9e5a6d45e028d6e39))
+* cargo update ([#329](https://github.com/aaronriekenberg/yahs/issues/329)) ([210f7fd](https://github.com/aaronriekenberg/yahs/commit/210f7fd6b50f75f17572c532215f2c9b1a4b53ce))
+* cargo update ([#330](https://github.com/aaronriekenberg/yahs/issues/330)) ([6db70d8](https://github.com/aaronriekenberg/yahs/commit/6db70d83a94a8865d76da2213cfcac7fd542b278))
+* cargo update ([#331](https://github.com/aaronriekenberg/yahs/issues/331)) ([28dd0e0](https://github.com/aaronriekenberg/yahs/commit/28dd0e06628a645ca201bea8478d5fdb02c58930))
+
 ## [2.17.3](https://github.com/aaronriekenberg/yahs/compare/yahs-v2.17.2...yahs-v2.17.3) (2026-12-04)
 
 
