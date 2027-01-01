@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.17.5](https://github.com/aaronriekenberg/yahs/compare/yahs-v2.17.4...yahs-v2.17.5) (2027-01-01)
+
+
+### Bug Fixes
+
+* bump smallvec from 1.16.7 to 1.16.8 ([#337](https://github.com/aaronriekenberg/yahs/issues/337)) ([9696678](https://github.com/aaronriekenberg/yahs/commit/9696678a88e89e7edb60d960d3b0ec935237ba4f))
+* cargo update ([#339](https://github.com/aaronriekenberg/yahs/issues/339)) ([a25a926](https://github.com/aaronriekenberg/yahs/commit/a25a926dfd5affe845b15b38788953e8653b181d))
+
 ## [2.17.4](https://github.com/aaronriekenberg/yahs/compare/yahs-v2.17.3...yahs-v2.17.4) (2026-12-31)
 
 
